@@ -1,12 +1,8 @@
-// Template for the real wrangler.jsonc (untracked — it carries your private
-// deploy domains and database id). Copy it to wrangler.jsonc and fill in:
+// Template for wrangler.jsonc, Replace with wrangler.jsonc and fill in:
 //
 //   1. database_id — run: bunx wrangler d1 create syncfocus
-//   2. routes — your custom domains, or delete the block to use the default
+//   2. routes — custom domains, or delete the block to use the default
 //      workers.dev URL
-//
-// API_KEY is not configured here: it's a Worker secret, set with
-// `bun run secret` (reads the untracked .env at the repo root).
 {
 	"$schema": "../node_modules/wrangler/config-schema.json",
 	"name": "syncfocus",
@@ -25,6 +21,6 @@
 		"not_found_handling": "none"
 	},
 	"routes": [
-		{ "pattern": "your.domain.tld", "custom_domain": true }
+		{ "pattern": "<your.domain.tld>", "custom_domain": true }
 	]
 }

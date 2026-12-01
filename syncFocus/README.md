@@ -31,6 +31,15 @@ bun run deploy
 bun run secret      # prompts for the API key; sets it as a Worker secret
 ```
 
+## Secrets
+
+The API key lives in an untracked `.env` at the repo root (see
+`.env.example`). Copy it and fill it in, then:
+
+```
+bun run secret      # pushes .env's API_KEY as a Worker secret
+```
+
 ## Vendored icons
 
 The SVGs under `static/img/` and the index at `static/focus-icons.json` are
