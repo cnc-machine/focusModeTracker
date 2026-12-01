@@ -17,6 +17,8 @@ bunx wrangler d1 execute syncfocus --remote --file schema.sql
 bunx wrangler d1 execute syncfocus --local --file schema.sql
 ```
 
+Copy the untracked config from the template: `cp wrangler.jsonc.example wrangler.jsonc`, then fill in `database_id` and your routes (see the comments in that file).
+
 ```
 bun run dev
 ```
