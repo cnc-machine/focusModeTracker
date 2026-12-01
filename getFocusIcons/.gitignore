@@ -1,0 +1,7 @@
+.DS_Store
+.build/
+.build-x86_64/
+.build-arm64/
+.build-*/
+output/
+output.tmp/

@@ -1,0 +1,22 @@
+{
+	"name": "focus-mode-tracker",
+	"private": true,
+	"workspaces": [
+		"syncFocus"
+	],
+	"scripts": {
+		"icons": "cd syncFocus && bun run icons",
+		"dev": "cd syncFocus && bun run dev",
+		"deploy": "cd syncFocus && bun run deploy",
+		"secret": "cd syncFocus && bun run secret",
+		"typecheck": "cd syncFocus && bun run typecheck"
+	},
+	"dependencies": {
+		"hono": "^4.6.16"
+	},
+	"devDependencies": {
+		"@cloudflare/workers-types": "^5.0.0",
+		"typescript": "^5.7.2",
+		"wrangler": "^4.0.0"
+	}
+}

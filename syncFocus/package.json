@@ -1,0 +1,11 @@
+{
+	"name": "syncfocus",
+	"private": true,
+	"scripts": {
+		"dev": "wrangler dev src/index.ts --env-file ../.env",
+		"deploy": "wrangler deploy",
+		"typecheck": "tsc",
+		"secret": "if [ -n \"$API_KEY\" ]; then printf '%s' \"$API_KEY\" | bunx wrangler secret put API_KEY; else bunx wrangler secret put API_KEY; fi",
+		"icons": "../getFocusIcons/bin/getFocusIcons --output ./static/img && mv ./static/img/output.json ./static/focus-icons.json"
+	}
+}

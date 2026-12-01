@@ -1,0 +1,21 @@
+# focusModeTracker
+
+Two related projects for tracking and visualising macOS Focus mode status:
+
+- [`getFocusIcons/`](getFocusIcons/README.md) — Swift tool that renders every
+  visible Focus mode (plus some extra icons) as multi-weight vector SVGs and 
+  an `output.json` index.
+- [`syncFocus/`](syncFocus/README.md) — Cloudflare Worker that accepts Focus
+  pushes (timestamp + mode, stored in D1) and renders a public status page
+  using the icons vendored from `getFocusIcons`' output.
+
+## Running
+
+From the repo root:
+
+```
+bun install        # installs syncFocus deps
+bun run dev        # local wrangler dev server
+bun run icons      # regenerate vendored icons (needs Full Disk Access)
+bun run deploy     # deploy the worker + assets
+```
