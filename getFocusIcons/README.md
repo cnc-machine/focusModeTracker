@@ -86,3 +86,4 @@ bin/getFocusIcons --output ./output
 - Colours resolve against light appearance, matching how Focus icons present in
   the system UI.
 - Relies on one private API; fine for local tools, not for the App Store.
+- Tested on macOS 15.6.1.
