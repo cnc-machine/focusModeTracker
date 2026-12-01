@@ -19,3 +19,8 @@ bun run dev        # local wrangler dev server
 bun run icons      # regenerate vendored icons (needs Full Disk Access)
 bun run deploy     # deploy the worker + assets
 ```
+
+Two files are untracked and must be created after cloning (templates provided):
+
+- `.env` ← copy `.env.example`, set `API_KEY` (feeds `bun run secret` and `bun run dev`)
+- `syncFocus/wrangler.jsonc` ← copy `syncFocus/wrangler.jsonc.example`, fill in `database_id` and routes
