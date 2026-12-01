@@ -49,7 +49,11 @@ export async function returnStatusPage(c: Context<{ Bindings: Env }>) {
 	).all<FocusUpdate>();
 	const focus: string | undefined = results[0]?.focus;
 	let statusName: string, statusImageURL: string;
-	if (!focus || focus == 'null') {
+	if (results.length === 0) {
+		// No data in the database at all: show Unknown.
+		statusName = "Unknown";
+		statusImageURL = "img/Unknown/regular.svg";
+	} else if (!focus || focus == 'null') {
 		// No focus active: show Available.
 		statusName = "Available";
 		statusImageURL = "img/Available/regular.svg";
