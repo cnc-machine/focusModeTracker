@@ -8,6 +8,9 @@ Two related projects for tracking and visualising macOS Focus mode status:
 - [`syncFocus/`](syncFocus/README.md) — Cloudflare Worker that accepts Focus
   pushes (timestamp + mode, stored in D1) and renders a public status page
   using the icons vendored from `getFocusIcons`' output.
+- [`shortcut/`](shortcut/README.md) — Cherri source + bun build for the
+  "Sync Focus" Shortcuts shortcut; triggered by Shortery, POSTs the current
+  Focus mode to the worker.
 
 ## Running
 

@@ -1,0 +1,10 @@
+{
+	"name": "focusmode-tracker-shortcut",
+	"private": true,
+	"scripts": {
+		"setup": "bun run setup.ts",
+		"build": "bun run build.ts",
+		"build:devel": "bun run build.ts devel",
+		"relink": "bun run relink.ts"
+	}
+}

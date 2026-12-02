@@ -1,0 +1,27 @@
+// Sync Focus — pushes the current Focus mode to the syncFocus worker.
+//
+// DO NOT put real secrets in this file: {{WORKER_URL}} and {{API_KEY}} are
+// injected by build.ts from the repo-root .env at build time.
+//
+// This shortcut is triggered by Shortery automations (see README.md) and is
+// deliberately self-contained: it queries the current Focus itself via the
+// first-party getFocusMode action (Shortcuts heritage: Workflow) instead of
+// consuming Shortery's trigger input, so the same iCloud-synced shortcut also
+// works with iOS Shortcuts automations.
+
+#include 'actions/web'
+#include 'actions/settings'
+
+const CurrentFocus = getFocusMode()
+
+if CurrentFocus {
+	@focus = CurrentFocus
+} else {
+	@focus = "null"
+}
+
+jsonRequest("{{WORKER_URL}}", "POST", {
+	"focus": "{@focus}"
+}, {
+	"x-api-key": "{{API_KEY}}"
+})

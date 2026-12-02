@@ -9,7 +9,9 @@
 		"dev": "cd syncFocus && bun run dev",
 		"deploy": "cd syncFocus && bun run deploy",
 		"secret": "cd syncFocus && bun run secret",
-		"typecheck": "cd syncFocus && bun run typecheck"
+		"typecheck": "cd syncFocus && bun run typecheck",
+	"shortcut:build": "cd shortcut && bun run build",
+	"shortcut:build:devel": "cd shortcut && bun run build:devel"
 	},
 	"dependencies": {
 		"hono": "^4.6.16"
